@@ -5,3 +5,10 @@ venv/
 env/
 .env
 .DS_Store
+
+# Internal files
+create_notebook.py
+generate_dashboard.py
+implementation_plan.md
+task.md
+walkthrough.md
